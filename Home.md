@@ -7,13 +7,14 @@ Welcome to the DEEP-BO wiki!
 
 ## Table of Contents
 
-* [[Set Up]]
+* [[Introduction]]
+* Preparation
   * [[Creating a Training Task]]
   * [[Validating a Task]]
-* [[How to Run]]
-  * [[Console Runner Interface]]
-  * [[Web API]]
+* [[How to Run DEEP-BO]]
+  * [[Runner Interface]]
+  * [[Web Interface]]
 * [[Results]]
 * [[Visualization]]
 * [[Debugging]]
-* [[Parallel BO]]
+* Parallelization
