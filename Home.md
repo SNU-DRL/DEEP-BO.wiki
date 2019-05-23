@@ -17,4 +17,4 @@ Welcome to the DEEP-BO wiki!
 * [[Results]]
 * [[Visualization]]
 * [[Debugging]]
-* Parallelization
+* [[Parallelization]]
