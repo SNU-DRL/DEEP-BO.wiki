@@ -9,9 +9,9 @@ Welcome to the DEEP-BO wiki!
 
 * [[Introduction]]
 * Preparation
-  * [[Creating a Training Task]]
-  * [[Design Hyperparameter Space]]
-  * [[Validating a Task]]
+  * [[Hyperparameter Space Design]]
+  * [[Training Task Creation]]
+  * [[Task Validation]]
 * [[How to Run DEEP-BO]]
   * [[Runner Interface]]
   * [[Web Interface]]
