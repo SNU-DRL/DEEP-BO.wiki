@@ -12,6 +12,7 @@ Welcome to the DEEP-BO wiki!
   * [[Hyperparameter Configuration]]
   * [[Evaluation Task]]
 * [[How to Run DEEP-BO]]
+  * [[Run Configuration]]
   * [[Runner Interface]]
   * [[Web Interface]]
 * [[Debugging]]
