@@ -3,7 +3,7 @@
 Obviously, to optimize your model, you need to code a basic model that works with the dataset.
 In samples, there are working code of two simple DNN models: _Multi-Layer Perceptron_ (or _Fully Connected Networks_) and, _LeNet_. 
 Each of these models is often used for regression and classification problem.
-If you have successfully installed the prerequisite package, each code should run without any problems.
+If you have successfully installed the prerequisite packages, each code should run without any problems.
 You should precede this kind of sanity check with the model code to be optimized.
 
 
