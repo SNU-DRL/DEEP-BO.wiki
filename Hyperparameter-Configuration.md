@@ -92,8 +92,9 @@ You can list the values in the list of **"range"** when you define the **"value_
 
 Next, you can describe continuous hyperparameters such as in the above _"continuous_param"_. The type of continuous parameter is usually a floating point.
 Unlike the discrete variable, the number of cases in which a value can be selected from a single real variable is infinite, so it is independent of the range. Therefore, this type of hyperparameter is much harder to tune than others. 
-To find a valid value on the log scale, combine **"power_of"** with **"range"**. In this case, the value of **"range"** is the exponent of the value of **"power_of"**.
-DEEP-BO selects the value of "range" on the linear scale and converts it to log scale.
+To find a valid value on the log scale, combine **"power_of"** with **"range"**. 
+In this case, the value of **"range"** is the exponent of the value of **"power_of"**.
+DEEP-BO selects a value on the linear scale and converts it to log scale.
 This is very useful for setting optimization parameters such as _"learning rate"_.
 
 You can also specify categorical variables like _"categorical_param"_. Note that the element type of **"range"** should be same of **"type"** here.
