@@ -71,8 +71,11 @@ Here is an example code of hyperparameter configuration. You can find the config
 ```
 This configuration document should be described in well-formed JSON. (Its validation can be done in https://jsonlint.com/)
 There are four top-level attributes: _"dataset"_, _"model"_, _"configuration"_, _"hyperparams"_. 
+
 The first two are mandatory and descriptive. DEEP-BO uses this information for the purpose of saving the results.
-The _"config"_ attribute is optional and used for configuration of special parameters which related to optimization performance such as max number of epochs. For example, set up the valid number of training epochs (here, we noted as _"max_epoch"_)  is critical to find an asymptotic performance within the given resource.   This may contain other related parameters.
+
+The _"config"_ attribute is optional and used for configuration of special parameters which related to optimization performance such as max number of epochs. For example, set up the valid number of training epochs (here, we noted as _"max_epoch"_)  is critical to find an asymptotic performance within the given resource.   
+This may contain other related parameters.
  
 The _"hyperparams"_ is the heart of this configuration. You should describe the chosen hyperparameters as its value. Each hyperparameter configuration has three mandatory attributes: **"type"**, **"value_type"**, **"range"**. **"type"** is to describe the type of parameter and its value should be stringified one of Python's built-in types (e.g. **"int"**, **"float"**, **"str"**). "value_type" is to set the property of hyperparameter. One of **"discrete"**, **"continuous"**, **"preordered"**, **"categorical"** is possible. 
 **"preordered"** is used for defining a preset of discrete values.
