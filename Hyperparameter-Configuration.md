@@ -16,7 +16,7 @@ You should precede this kind of sanity check with the model code to be optimized
 You should choose the hyperparameters and describe the type of each hyperparameter.
 When you have made the model work, you have already selected the hyperparameters and their default values.
 So you knew what the type of each hyperparameter is.
-Because python is an untyped language, the type of parameter is cast by its value. 
+Because Python is a dynamic typing language, the type of parameter is cast by its value. 
 It is a significant feature of interpretation languages, however, it can be harmful that implicit casting, especially, invalid interpretation of values in a JSON representation, causes unexpected behavior of the code. Therefore, schema information of hyperparameters is required. 
 
 The key to optimizing hyperparameters is to predict the range and distribution of each value to include hyperparameter vectors that are expected to have optimal.
