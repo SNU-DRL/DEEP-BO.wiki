@@ -1,9 +1,19 @@
 # DEEP-BO Guide
 
+## Welcome!
 
-Welcome to the DEEP-BO wiki!
 
-*Sorry, we are now under construction!*
+
+We are delighted to introduce DEEP-BO, an automatic hyperparameter optimization framework.
+
+We hope DEEP-BO will be helpful to optimize your DNN model.
+
+## NOTICE
+
+*Sorry, we are under construction.*
+*We are working hard to finish soon.* 
+
+-------
 
 ## Table of Contents
 
