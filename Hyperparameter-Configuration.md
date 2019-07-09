@@ -2,8 +2,8 @@
 
 Obviously, to optimize your model, you need to code a basic model that works with the dataset.
 In samples, there are working code of two simple DNN models:
- *  _Multi-Layer Perceptron_ (or _Fully Connected Networks_) 
- * _LeNet_. 
+ *  [_Multi-Layer Perceptron_ (or _Fully Connected Networks_)](https://github.com/snu-adsl/DEEP-BO/blob/master/samples/kin8nm_mlp_keras.py) 
+ * _LeNet_ 
 
 Each of these models is often used for regression and classification problem.
 If you have successfully installed the prerequisite packages, each code should run without any problems.
