@@ -96,7 +96,8 @@ To find a valid value on the log scale, combine **"power_of"** with **"range"**.
 DEEP-BO selects the value of "range" on the linear scale and converts it to log scale.
 This is very useful for setting optimization parameters such as _"learning rate"_.
 
-You can also specify categorical variables like _"categorical_param"_. the element type of **"range"** should be same of **"type"** here.
+You can also specify categorical variables like _"categorical_param"_. Note that the element type of **"range"** should be same of **"type"** here.
 
-Finally, this configuration will be saved with *.json file under the hyperparameter configuration directory(_/hp_conf/_). 
+Finally, this configuration will be saved with *.json file under the hyperparameter configuration directory(**/hp_conf/**). 
 The name of the file is used as an identification string in a run configuration which will be described later section.
+
