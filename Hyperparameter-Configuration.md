@@ -25,7 +25,7 @@ Training DNNs typically require architecture parameters, optimization parameters
 Each of these has a very different type and valid range.
 
 DEEP-BO defines a JSON document schema with hyperparameter settings to explicitly describe valid hyperparameters.
-Here is an example code of hyperparameter configuration. You can find the configuration document of samples under **/hconf/** directory.
+Here is an example code of hyperparameter configuration. You can find the configuration document of samples under [**/hp_conf/**](https://github.com/snu-adsl/DEEP-BO/tree/master/hp_conf) directory.
 
 ```json
 {
