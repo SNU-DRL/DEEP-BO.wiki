@@ -8,7 +8,7 @@ Welcome to the DEEP-BO wiki!
 ## Table of Contents
 
 * [[1. Introduction]]
-* 2. Preparation
+* [[2. Preparation]]
   * [[2.1. Hyperparameter Configuration]]
   * [[2.2. Evaluation Task]]
 * [[3. How to Run DEEP-BO]]
