@@ -98,5 +98,5 @@ This is very useful for setting optimization parameters such as _"learning rate"
 
 You can also specify categorical variables like _"categorical_param"_. the element type of **"range"** should be same of **"type"** here.
 
-Finally, this configuration will be saved with *.json file under the hyperparameter configuration directory(_/hconf/_). 
+Finally, this configuration will be saved with *.json file under the hyperparameter configuration directory(_/hp_conf/_). 
 The name of the file is used as an identification string in a run configuration which will be described later section.
