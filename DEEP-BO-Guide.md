@@ -26,9 +26,7 @@ This guide is organized as thus:
   * 5.2. Networking Issues
 
 
-If you are new to DEEP-BO, we recommend reading an overview in Chapter 1.
-This guide does not describe the backgrounds regarding DNNs or hyperparameter optimization. If you are not familiar with these topics, read [deep learning book](http://www.deeplearningbook.org/) or [our paper](https://arxiv.org/abs/1905.09680) first.
-
+If you are using DEEP-BO for the first time, it is recommended that you read the overview in Chapter 1.
 When your model is prepared and wants to be optimized, start to read Chapter 2.
 In this chapter, you can learn how to design the hyperparameter configuration of your model, and to make to train your model independently.
 
