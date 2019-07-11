@@ -13,7 +13,7 @@ This guide is organized as thus:
 * [[2. Preparation]]
   * [[2.1. Hyperparameter Configuration]]
   * [[2.2. Evaluation Task]]
-* [[3. Run DEEP-BO]]
+* [[3. How to Run]]
   * [[3.1. Run Configuration]]
   * [[3.2. Runner Interface]]
   * [[3.3. Web Interface]]
