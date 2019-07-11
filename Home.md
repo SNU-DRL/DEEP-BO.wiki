@@ -18,8 +18,8 @@ This guide is organized as thus:
   * [[3.2. Runner Interface]]
   * [[3.3. Web Interface]]
   * [[3.4. Parallelization]]
-* [[4. Report]]
-  * 4.1. Optimization Result
+* [[4. HPO Report]]
+  * 4.1. Best Configuration
   * 4.2. Visualization
 * [[5. Trouble Shootings]]
   * 5.1. Debugging Errors
