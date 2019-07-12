@@ -15,7 +15,7 @@ This guide is organized as thus:
   * [[2.2. Evaluation Task]]
 * [[3. How to Run]]
   * [[3.1. Run Configuration]]
-  * [[3.2. Single Runner Interface]]
+  * [[3.2. Runner Interface]]
   * [[3.3. Web Interface]]
   * [[3.4. Parallelization]]
 * [[4. Trouble Shootings]]
@@ -37,12 +37,14 @@ Refer to the Parallelization section to configure a parallel BO system consist o
 
 
 ## NOTICE
-*Sorry, some chapters are under construction.*
-*We are working hard to finish soon.* 
+[[4. Trouble shootings]] is under construction. 
+If you have any issue or suggestions, create an issue in 'issues'.
+Frequency asked and solved issues will be revealed in this section.
 
 
 ## Acknowledgements
 
+Thanks to chshin for your update suggestion.
 (SPECIAL THANKS TO BE UPDATED)
 
 This work was supported by the National Research Foundation of Korea (NRF) grant funded by the Korea government(MSIT).
