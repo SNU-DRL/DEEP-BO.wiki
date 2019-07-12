@@ -15,7 +15,7 @@ This guide is organized as thus:
   * [[2.2. Evaluation Task]]
 * [[3. How to Run]]
   * [[3.1. Run Configuration]]
-  * [[3.2. Runner Interface]]
+  * [[3.2. Single Runner Interface]]
   * [[3.3. Web Interface]]
   * [[3.4. Parallelization]]
 * [[4. HPO Report]]
