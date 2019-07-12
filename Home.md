@@ -35,8 +35,6 @@ This reduces the possibility of fatal errors that can occur during long-term par
 The section **Web Interface** describes the communication mechanism through the REST API.
 Refer to the **Parallelization** section to configure a parallel BO system consist of many training processors.
 
-(TO BE ADDED)
-
 
 ## NOTICE
 *Sorry, some chapters are under construction.*
