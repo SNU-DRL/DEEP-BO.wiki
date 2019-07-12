@@ -18,13 +18,9 @@ This guide is organized as thus:
   * [[3.2. Single Runner Interface]]
   * [[3.3. Web Interface]]
   * [[3.4. Parallelization]]
-* [[4. HPO Report]]
-  * 4.1. Best Configuration
-  * 4.2. Visualization
-* [[5. Trouble Shootings]]
-  * 5.1. Debugging Errors
-  * 5.2. Networking Issues
-
+* [[4. Trouble Shootings]]
+  * 4.1. Debugging Errors
+  * 4.2. Networking Issues
 
 If you are using DEEP-BO for the first time, it is recommended that you read the overview in Chapter 1.
 When your model is prepared and wants to be optimized, start to read Chapter 2.
