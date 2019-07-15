@@ -38,7 +38,7 @@ Refer to the Parallelization section to configure a parallel BO system consist o
 
 ## NOTICE
 [[4. Trouble shootings]] is under construction. 
-If you have any issue or suggestions, create an issue in 'issues'.
+If you have any issue or suggestions, create an issue in 'Issues' of top menu.
 Frequency asked and solved issues will be revealed in this section.
 
 
