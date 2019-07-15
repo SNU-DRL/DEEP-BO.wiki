@@ -45,6 +45,7 @@ Frequency asked and solved issues will be revealed in this section.
 ## Acknowledgements
 
 Thanks to ch-shin for your update suggestion.
+
 (SPECIAL THANKS TO BE UPDATED)
 
 This work was supported by the National Research Foundation of Korea (NRF) grant funded by the Korea government(MSIT).
