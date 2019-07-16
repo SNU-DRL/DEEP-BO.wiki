@@ -29,7 +29,7 @@ You can learn how to design the hyperparameter configuration of your model, and 
 When your preparation is successfully finished, read Chapter 3 to optimize the hyperparameters of yours.
 In Run Configuration section, the parameters of DEEP-BO to support various system configurations are described. 
 Here you can learn how to configure it for your system.
-It is recommended that you run DEEP-BO in single BO mode for the first time(Single Runner Interface).
+It is recommended that you run DEEP-BO in single BO mode for the first time(Runner Interface).
 Even if you have plan to run parallel BO, it is a good idea to check for errors in single mode. 
 This reduces the possibility of fatal errors that can occur during long-term parallel execution.
 The section Web Interface describes the communication mechanism through the REST API.
